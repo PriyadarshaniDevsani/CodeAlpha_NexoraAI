@@ -41,7 +41,7 @@ Task2_FAQ_Chatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/PriyadarshaniDevsan/CodeAlpha_NexoraAI.git
+git clone https://github.com/PriyadarshaniDevsani/CodeAlpha_NexoraAI.git
 ```
 
 ### 2. Navigate to the project folder
